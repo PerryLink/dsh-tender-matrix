@@ -1,8 +1,8 @@
 <div align="center">
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="docs/assets/dsh-tender-matrix-hero-en-dark.webp">
-  <img src="docs/assets/dsh-tender-matrix-hero-en-light.webp" width="100%" alt="dsh-tender-matrix banner: the plugin name and two value lines on the left; on the right, a real scoring-matrix fixture — row 1 bidderA 32 exceeds maxScore 30, so TM-002 reports warn; one of seven rules fires and two are skipped because target is unset.">
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/PerryLink/dsh-tender-matrix/main/docs/assets/dsh-tender-matrix-hero-en-dark.webp">
+  <img src="https://raw.githubusercontent.com/PerryLink/dsh-tender-matrix/main/docs/assets/dsh-tender-matrix-hero-en-light.webp" width="100%" alt="dsh-tender-matrix banner: the plugin name and two value lines on the left; on the right, a real scoring-matrix fixture — row 1 bidderA 32 exceeds maxScore 30, so TM-002 reports warn; one of seven rules fires and two are skipped because target is unset.">
 </picture>
 
 # dsh-tender-matrix
@@ -45,8 +45,8 @@ dsh plugin --profile <name> add dsh-tender-matrix
 It returns a list of which row, which column, and what differs, for tender agencies, bid-evaluation support and internal review to verify item by item. It does **not** pass a compliance verdict, assign liability, replace the reviewer, or decide who should win — scoring is the evaluation committee's independent judgement, and the weights and criteria belong to the tender document.
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="docs/assets/dsh-tender-matrix-flow-v5-dark.svg">
-  <img src="docs/assets/dsh-tender-matrix-flow-v5-light.svg" width="100%" alt="dsh-tender-matrix structure: the material is parsed into a header plus rows; each column of the scoring matrix carries the rules that read it — TM-001 on the header, TM-006 on seq, TM-003 on maxScore, TM-004 on bidderA, TM-005 and TM-007 on basis, and TM-002 on the bidderA cell comparing 32 > 30; TM-003/TM-004 are skipped because target is unset; two exits, issues[] and skipped[], and no compliance verdict.">
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/PerryLink/dsh-tender-matrix/main/docs/assets/dsh-tender-matrix-flow-v5-dark.svg">
+  <img src="https://raw.githubusercontent.com/PerryLink/dsh-tender-matrix/main/docs/assets/dsh-tender-matrix-flow-v5-light.svg" width="100%" alt="dsh-tender-matrix structure: the material is parsed into a header plus rows; each column of the scoring matrix carries the rules that read it — TM-001 on the header, TM-006 on seq, TM-003 on maxScore, TM-004 on bidderA, TM-005 and TM-007 on basis, and TM-002 on the bidderA cell comparing 32 > 30; TM-003/TM-004 are skipped because target is unset; two exits, issues[] and skipped[], and no compliance verdict.">
 </picture>
 
 ## Three-step setup
@@ -114,7 +114,7 @@ The sample input is `samples/quickstart/input/TM-001-unsafe.json`, the expected 
 
 ### Examples
 
-![dsh-tender-matrix: real terminal run](docs/assets/dsh-tender-matrix-demo.gif)
+![dsh-tender-matrix: real terminal run](https://raw.githubusercontent.com/PerryLink/dsh-tender-matrix/main/docs/assets/dsh-tender-matrix-demo.gif)
 
 *Animated replay of a real run recorded in this repository.*
 

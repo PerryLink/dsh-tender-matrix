@@ -1,8 +1,8 @@
 <div align="center">
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="docs/assets/dsh-tender-matrix-hero-zh-dark.webp">
-  <img src="docs/assets/dsh-tender-matrix-hero-zh-light.webp" width="100%" alt="dsh-tender-matrix 横幅：左侧是插件名与两句价值说明；右侧是一份真实评分矩阵夹具——第 1 行「投标人A」32 分超过「分值」30，TM-002 命中 warn；七条规则中 1 条命中、2 条因 target 未配置进入 skipped。">
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/PerryLink/dsh-tender-matrix/main/docs/assets/dsh-tender-matrix-hero-zh-dark.webp">
+  <img src="https://raw.githubusercontent.com/PerryLink/dsh-tender-matrix/main/docs/assets/dsh-tender-matrix-hero-zh-light.webp" width="100%" alt="dsh-tender-matrix 横幅：左侧是插件名与两句价值说明；右侧是一份真实评分矩阵夹具——第 1 行「投标人A」32 分超过「分值」30，TM-002 命中 warn；七条规则中 1 条命中、2 条因 target 未配置进入 skipped。">
 </picture>
 
 # dsh-tender-matrix
@@ -40,7 +40,7 @@ dsh plugin --profile <name> add dsh-tender-matrix
 
 ## 它是什么
 
-![dsh-tender-matrix 真实终端运行](docs/assets/dsh-tender-matrix-demo.gif)
+![dsh-tender-matrix 真实终端运行](https://raw.githubusercontent.com/PerryLink/dsh-tender-matrix/main/docs/assets/dsh-tender-matrix-demo.gif)
 
 *本仓库一次真实运行的动图回放。*
 
@@ -49,8 +49,8 @@ dsh plugin --profile <name> add dsh-tender-matrix
 它输出一份「哪一行、哪一栏、差什么」的清单，供招标代理、评标辅助与内审逐条复核。它**不**判合规、不认定责任、不替代审核人，也不判断谁应当中标——评分是评标委员会的独立判断，权重与评审标准属于招标文件。
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="docs/assets/dsh-tender-matrix-flow-v5-dark.svg">
-  <img src="docs/assets/dsh-tender-matrix-flow-v5-light.svg" width="100%" alt="dsh-tender-matrix 结构图：材料经 parseTable 归一化为表头加行；评分矩阵的每一栏标注读取它的规则——表头 TM-001、序号 TM-006、分值 TM-003、投标人A 的 TM-004、评分依据的 TM-005 与 TM-007，TM-002 落在投标人A 的单元格上比较 32 > 30；TM-003/TM-004 因 target 未配置进入 skipped；底部是 issues[] 与 skipped[] 两个出口，报告不判合规。">
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/PerryLink/dsh-tender-matrix/main/docs/assets/dsh-tender-matrix-flow-v5-dark.svg">
+  <img src="https://raw.githubusercontent.com/PerryLink/dsh-tender-matrix/main/docs/assets/dsh-tender-matrix-flow-v5-light.svg" width="100%" alt="dsh-tender-matrix 结构图：材料经 parseTable 归一化为表头加行；评分矩阵的每一栏标注读取它的规则——表头 TM-001、序号 TM-006、分值 TM-003、投标人A 的 TM-004、评分依据的 TM-005 与 TM-007，TM-002 落在投标人A 的单元格上比较 32 > 30；TM-003/TM-004 因 target 未配置进入 skipped；底部是 issues[] 与 skipped[] 两个出口，报告不判合规。">
 </picture>
 
 ## 三步上手

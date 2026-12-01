@@ -1,8 +1,8 @@
 <div align="center">
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="docs/assets/dsh-tender-matrix-hero-en-dark.webp">
-  <img src="docs/assets/dsh-tender-matrix-hero-en-light.webp" width="100%" alt="Banner do dsh-tender-matrix: à esquerda, o nome do plugin e duas frases de valor; à direita, uma matriz de pontuação real — a linha 1 tem bidderA 32 acima de maxScore 30, então TM-002 marca warn; das sete regras, uma dispara e duas são puladas porque target não está configurado.">
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/PerryLink/dsh-tender-matrix/main/docs/assets/dsh-tender-matrix-hero-en-dark.webp">
+  <img src="https://raw.githubusercontent.com/PerryLink/dsh-tender-matrix/main/docs/assets/dsh-tender-matrix-hero-en-light.webp" width="100%" alt="Banner do dsh-tender-matrix: à esquerda, o nome do plugin e duas frases de valor; à direita, uma matriz de pontuação real — a linha 1 tem bidderA 32 acima de maxScore 30, então TM-002 marca warn; das sete regras, uma dispara e duas são puladas porque target não está configurado.">
 </picture>
 
 # dsh-tender-matrix
@@ -43,11 +43,11 @@ dsh plugin --profile <name> add dsh-tender-matrix
 Devolve uma lista de qual linha, qual coluna e o que difere, para a agência de licitação, o apoio à avaliação e a revisão interna conferirem ponto a ponto. **Não** emite veredicto de conformidade, não atribui responsabilidade, não substitui o revisor nem decide quem deve ganhar: a pontuação é o julgamento independente do comitê de avaliação, e os pesos e critérios pertencem ao documento do concurso.
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="docs/assets/dsh-tender-matrix-flow-v5-dark.svg">
-  <img src="docs/assets/dsh-tender-matrix-flow-v5-light.svg" width="100%" alt="Estrutura do dsh-tender-matrix: o material é analisado em cabeçalho mais linhas; cada coluna da matriz leva as regras que a leem — TM-001 no cabeçalho, TM-006 em seq, TM-003 em maxScore, TM-004 em bidderA, TM-005 e TM-007 em basis, e TM-002 na célula bidderA comparando 32 > 30; TM-003/TM-004 são puladas porque target não está configurado; duas saídas, issues[] e skipped[], sem veredicto de conformidade.">
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/PerryLink/dsh-tender-matrix/main/docs/assets/dsh-tender-matrix-flow-v5-dark.svg">
+  <img src="https://raw.githubusercontent.com/PerryLink/dsh-tender-matrix/main/docs/assets/dsh-tender-matrix-flow-v5-light.svg" width="100%" alt="Estrutura do dsh-tender-matrix: o material é analisado em cabeçalho mais linhas; cada coluna da matriz leva as regras que a leem — TM-001 no cabeçalho, TM-006 em seq, TM-003 em maxScore, TM-004 em bidderA, TM-005 e TM-007 em basis, e TM-002 na célula bidderA comparando 32 > 30; TM-003/TM-004 são puladas porque target não está configurado; duas saídas, issues[] e skipped[], sem veredicto de conformidade.">
 </picture>
 
-![dsh-tender-matrix: execução real de terminal](docs/assets/dsh-tender-matrix-demo.gif)
+![dsh-tender-matrix: execução real de terminal](https://raw.githubusercontent.com/PerryLink/dsh-tender-matrix/main/docs/assets/dsh-tender-matrix-demo.gif)
 
 *Repetição animada de uma execução real registrada neste repositório.*
 

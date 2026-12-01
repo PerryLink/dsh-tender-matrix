@@ -1,8 +1,8 @@
 <div align="center">
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="docs/assets/dsh-tender-matrix-hero-en-dark.webp">
-  <img src="docs/assets/dsh-tender-matrix-hero-en-light.webp" width="100%" alt="dsh-tender-matrix बैनर: बाईं ओर प्लगइन का नाम और दो मूल्य-पंक्तियाँ; दाईं ओर एक वास्तविक अंक-मैट्रिक्स — पंक्ति 1 में bidderA 32, maxScore 30 से अधिक है, इसलिए TM-002 warn देता है; सात नियमों में एक लागू होता है और दो skipped हैं क्योंकि target सेट नहीं है।">
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/PerryLink/dsh-tender-matrix/main/docs/assets/dsh-tender-matrix-hero-en-dark.webp">
+  <img src="https://raw.githubusercontent.com/PerryLink/dsh-tender-matrix/main/docs/assets/dsh-tender-matrix-hero-en-light.webp" width="100%" alt="dsh-tender-matrix बैनर: बाईं ओर प्लगइन का नाम और दो मूल्य-पंक्तियाँ; दाईं ओर एक वास्तविक अंक-मैट्रिक्स — पंक्ति 1 में bidderA 32, maxScore 30 से अधिक है, इसलिए TM-002 warn देता है; सात नियमों में एक लागू होता है और दो skipped हैं क्योंकि target सेट नहीं है।">
 </picture>
 
 # dsh-tender-matrix
@@ -43,11 +43,11 @@ dsh plugin --profile <name> add dsh-tender-matrix
 यह बताता है कि कौन-सी पंक्ति, कौन-सा कॉलम और क्या अंतर है, ताकि निविदा एजेंसी, मूल्यांकन सहायता और आंतरिक समीक्षा इसे मद-दर-मद जाँच सकें। यह **नहीं** करता: अनुपालन का निर्णय, दायित्व का निर्धारण, समीक्षक का प्रतिस्थापन, या यह तय करना कि किसे जीतना चाहिए — अंक देना मूल्यांकन समिति का स्वतंत्र निर्णय है, और भार व मानदंड निविदा दस्तावेज़ के हैं।
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="docs/assets/dsh-tender-matrix-flow-v5-dark.svg">
-  <img src="docs/assets/dsh-tender-matrix-flow-v5-light.svg" width="100%" alt="dsh-tender-matrix संरचना: सामग्री parseTable से शीर्षक और पंक्तियों में बदलती है; मैट्रिक्स का प्रत्येक कॉलम उसे पढ़ने वाले नियमों के साथ अंकित है — शीर्षक पर TM-001, seq पर TM-006, maxScore पर TM-003, bidderA पर TM-004, basis पर TM-005 और TM-007, और bidderA सेल पर TM-002 जो 32 > 30 की तुलना करता है; TM-003/TM-004 target सेट न होने से skipped हैं; नीचे issues[] और skipped[] के दो निर्गम, कोई अनुपालन निर्णय नहीं।">
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/PerryLink/dsh-tender-matrix/main/docs/assets/dsh-tender-matrix-flow-v5-dark.svg">
+  <img src="https://raw.githubusercontent.com/PerryLink/dsh-tender-matrix/main/docs/assets/dsh-tender-matrix-flow-v5-light.svg" width="100%" alt="dsh-tender-matrix संरचना: सामग्री parseTable से शीर्षक और पंक्तियों में बदलती है; मैट्रिक्स का प्रत्येक कॉलम उसे पढ़ने वाले नियमों के साथ अंकित है — शीर्षक पर TM-001, seq पर TM-006, maxScore पर TM-003, bidderA पर TM-004, basis पर TM-005 और TM-007, और bidderA सेल पर TM-002 जो 32 > 30 की तुलना करता है; TM-003/TM-004 target सेट न होने से skipped हैं; नीचे issues[] और skipped[] के दो निर्गम, कोई अनुपालन निर्णय नहीं।">
 </picture>
 
-![dsh-tender-matrix का असली टर्मिनल रन](docs/assets/dsh-tender-matrix-demo.gif)
+![dsh-tender-matrix का असली टर्मिनल रन](https://raw.githubusercontent.com/PerryLink/dsh-tender-matrix/main/docs/assets/dsh-tender-matrix-demo.gif)
 
 *इस रिपॉज़िटरी में दर्ज असली रन का एनिमेटेड रीप्ले।*
 
