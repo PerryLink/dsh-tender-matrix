@@ -11,7 +11,7 @@
 
 Um verificador do DeepSeek Harness para agências de licitação, apoio à avaliação e revisão interna: lê uma matriz de pontuação (cabeçalho do processo mais uma linha por fator de avaliação) e confere a aritmética e a completude dessa própria matriz com um pacote de regras versionado.
 
-Última verificação: DeepSeek Harness `dsh-v0.2.3-alpha.4` (2026-12-05).
+Última verificação: DeepSeek Harness `dsh-v0.3.0-alpha.1` (2026-12-12).
 
 [Instalação](#instalação-em-três-passos) · [Configuração](#configuração) · [FAQ](#faq) · [简体中文](README.md) · [English](README.en.md) · [Español](README.es.md) · [Português](README.pt.md) · [हिन्दी](README.hi.md)
 
