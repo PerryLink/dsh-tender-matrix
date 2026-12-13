@@ -1,13 +1,12 @@
 <div align="center">
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/PerryLink/dsh-tender-matrix/main/docs/assets/dsh-tender-matrix-hero-en-dark.webp">
-  <img src="https://raw.githubusercontent.com/PerryLink/dsh-tender-matrix/main/docs/assets/dsh-tender-matrix-hero-en-light.webp" width="100%" alt="dsh-tender-matrix banner: the plugin name and two value lines on the left; on the right, a real scoring-matrix fixture — row 1 bidderA 32 exceeds maxScore 30, so TM-002 reports warn; one of seven rules fires and two are skipped because target is unset.">
-</picture>
+<img src="https://raw.githubusercontent.com/PerryLink/dsh-tender-matrix/main/docs/assets/dsh-tender-matrix-tool-card-2026-12-13.png" width="100%" alt="dsh-tender-matrix real tool-result card: the tender_matrix call expanded in the DeepSeek Harness Web UI, showing its input arguments and the tool's real output">
+
+<sub>Real screenshot (2026-12-13, DSH <code>dsh-v0.3.0-rc.1</code>): the Web UI rendering of the <code>tender_matrix</code> tool result — the scoring-matrix material of <code>samples/quickstart/input/TM-001-unsafe.json</code> as input and the tool's genuine Markdown check report as output (totals: 0 errors · 1 warning · 0 info; the <code>TM-001</code> header lacks the <code>project</code> and <code>method</code> fields; <code>TM-003</code> / <code>TM-004</code> are listed as not run because the rule pack does not configure their totals). The session is a fixture built from the real tool output and loaded by the host, not a mockup.</sub>
 
 # dsh-tender-matrix
 
-Current version `0.2.23`.
+Current version `0.2.24`.
 
 **Point out the arithmetic errors in an evaluation-factor scoring matrix before the review meeting — differences only, never the committee's verdict.**
 
@@ -341,6 +340,8 @@ pnpm run check:citations           # rule citation gate
 pnpm pack                          # the published tarball
 node ../scripts/sync-shared.mjs dsh-tender-matrix   # refresh src/shared
 ```
+
+The README hero is now a **real tool-result-card screenshot**, `docs/assets/dsh-tender-matrix-tool-card-2026-12-13.png`: the tool's genuine output on the shipped `samples/quickstart` sample was turned by `make-session.mjs` into a host-validated v4 session fixture, rendered by the DSH v0.3.0-rc.1 Web UI in an isolated `DSH_HOME`, and captured with Playwright (2026-12-13; capture pipeline: [`00-live/fleet-2026-12-13/assets/toolview-capture/README.md`](https://github.com/PerryLink/deepseek-community-hub/blob/main/00-live/fleet-2026-12-13/assets/toolview-capture/README.md)). The generated older hero, flow and demo images stay in `docs/assets/` for external links.
 
 `prepublishOnly` re-runs the gate, so a release cannot ship a drifted tree. README images are generated programmatically by `scripts/gen-readme-assets.py` (Python + Pillow: four hero WebPs and `docs/assets/dsh-tender-matrix-flow-v5-{light,dark}.svg`) and are safe to re-run.
 

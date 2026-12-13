@@ -1,13 +1,12 @@
 <div align="center">
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/PerryLink/dsh-tender-matrix/main/docs/assets/dsh-tender-matrix-hero-zh-dark.webp">
-  <img src="https://raw.githubusercontent.com/PerryLink/dsh-tender-matrix/main/docs/assets/dsh-tender-matrix-hero-zh-light.webp" width="100%" alt="dsh-tender-matrix 横幅：左侧是插件名与两句价值说明；右侧是一份真实评分矩阵夹具——第 1 行「投标人A」32 分超过「分值」30，TM-002 命中 warn；七条规则中 1 条命中、2 条因 target 未配置进入 skipped。">
-</picture>
+<img src="https://raw.githubusercontent.com/PerryLink/dsh-tender-matrix/main/docs/assets/dsh-tender-matrix-tool-card-2026-12-13.png" width="100%" alt="dsh-tender-matrix 真实工具结果卡片：DeepSeek Harness Web UI 中 tender_matrix 工具调用展开后的输入参数与真实输出">
+
+<sub>真实截图（2026-12-13，DSH <code>dsh-v0.3.0-rc.1</code>）：Web UI 对 <code>tender_matrix</code> 工具结果的真实渲染——输入是 <code>samples/quickstart/input/TM-001-unsafe.json</code> 的打分矩阵材料，输出是工具真实返回的 Markdown 核对报告（统计：错误 0 · 提示 1 · 参考 0；<code>TM-001</code> 表头缺少 <code>project</code>、<code>method</code> 两个字段；<code>TM-003</code> / <code>TM-004</code> 因规则库未配置合计目标列入未执行）。会话由真实工具输出构造成 fixture，再交给宿主读取与渲染，非示意图。</sub>
 
 # dsh-tender-matrix
 
-当前版本 `0.2.23`。
+当前版本 `0.2.24`。
 
 **在评审会之前，把评标因素评分矩阵里的算术错误逐行指出来——只列差异，不替评标委员会下结论。**
 
@@ -335,6 +334,8 @@ pnpm run check:citations           # 规则引文门
 pnpm pack                          # 发布 tarball
 node ../scripts/sync-shared.mjs dsh-tender-matrix   # 刷新 src/shared
 ```
+
+README 的 hero 已换成**真实工具结果截图** `docs/assets/dsh-tender-matrix-tool-card-2026-12-13.png`：工具在 `samples/quickstart` 自带样例上的真实输出经 `make-session.mjs` 构造成宿主校验通过的 v4 会话 fixture，再由隔离 `DSH_HOME` 中的 DSH v0.3.0-rc.1 Web UI 渲染并用 Playwright 截图（2026-12-13；采集管线见 [`00-live/fleet-2026-12-13/assets/toolview-capture/README.md`](https://github.com/PerryLink/deepseek-community-hub/blob/main/00-live/fleet-2026-12-13/assets/toolview-capture/README.md)）。程序生成的旧 hero、流程图与演示图保留在 `docs/assets/` 供外链使用。
 
 `prepublishOnly` 会重跑门禁，因此带病的工作树无法发布。配图由 `scripts/gen-readme-assets.py` 程序化生成（Python + Pillow：四张 hero WebP 与 `docs/assets/dsh-tender-matrix-flow-v5-{light,dark}.svg`），可重复执行。
 

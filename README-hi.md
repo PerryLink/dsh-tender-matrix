@@ -1,11 +1,12 @@
 <div align="center">
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/PerryLink/dsh-tender-matrix/main/docs/assets/dsh-tender-matrix-hero-en-dark.webp">
-  <img src="https://raw.githubusercontent.com/PerryLink/dsh-tender-matrix/main/docs/assets/dsh-tender-matrix-hero-en-light.webp" width="100%" alt="dsh-tender-matrix बैनर: बाईं ओर प्लगइन का नाम और दो मूल्य-पंक्तियाँ; दाईं ओर एक वास्तविक अंक-मैट्रिक्स — पंक्ति 1 में bidderA 32, maxScore 30 से अधिक है, इसलिए TM-002 warn देता है; सात नियमों में एक लागू होता है और दो skipped हैं क्योंकि target सेट नहीं है।">
-</picture>
+<img src="https://raw.githubusercontent.com/PerryLink/dsh-tender-matrix/main/docs/assets/dsh-tender-matrix-tool-card-2026-12-13.png" width="100%" alt="dsh-tender-matrix का वास्तविक टूल-परिणाम कार्ड: DeepSeek Harness Web UI में tender_matrix कॉल खुला हुआ, उसके इनपुट आर्ग्युमेंट और टूल का वास्तविक आउटपुट">
+
+<sub>वास्तविक स्क्रीनशॉट (2026-12-13, DSH <code>dsh-v0.3.0-rc.1</code>): <code>tender_matrix</code> टूल-परिणाम का Web UI रेंडर — इनपुट में <code>samples/quickstart/input/TM-001-unsafe.json</code> की अंक-मैट्रिक्स सामग्री और आउटपुट में टूल की वास्तविक Markdown जाँच रिपोर्ट (कुल: 0 त्रुटि · 1 चेतावनी · 0 सूचना; <code>TM-001</code> शीर्षक में <code>project</code> और <code>method</code> फ़ील्ड नहीं; <code>TM-003</code> / <code>TM-004</code> कारण सहित "नहीं चला" में)। सत्र वास्तविक टूल-आउटपुट से बनाए fixture से लोड हुआ, कोई mockup नहीं।</sub>
 
 # dsh-tender-matrix
+
+वर्तमान संस्करण `0.2.24`।
 
 **समीक्षा बैठक से पहले मूल्यांकन-कारक अंक-मैट्रिक्स की अंकगणितीय गलतियाँ पंक्ति-दर-पंक्ति बताएँ — केवल अंतर, समिति का निर्णय नहीं।**
 
@@ -339,6 +340,8 @@ pnpm run check:citations           # नियम उद्धरण-द्व�
 pnpm pack                          # प्रकाशित tarball
 node ../scripts/sync-shared.mjs dsh-tender-matrix   # src/shared ताज़ा करें
 ```
+
+README का hero अब **वास्तविक टूल-परिणाम स्क्रीनशॉट** है, `docs/assets/dsh-tender-matrix-tool-card-2026-12-13.png`: शामिल `samples/quickstart` नमूने पर टूल का वास्तविक आउटपुट `make-session.mjs` से होस्ट द्वारा सत्यापित v4 सत्र fixture बनाया गया, अलग `DSH_HOME` में DSH v0.3.0-rc.1 Web UI ने उसे रेंडर किया और Playwright से स्क्रीनशॉट लिया गया (2026-12-13; कैप्चर पाइपलाइन: [`00-live/fleet-2026-12-13/assets/toolview-capture/README.md`](https://github.com/PerryLink/deepseek-community-hub/blob/main/00-live/fleet-2026-12-13/assets/toolview-capture/README.md))। पुराने प्रोग्रामेटिक hero, फ़्लो डायग्राम और डेमो चित्र बाहरी लिंक के लिए `docs/assets/` में बने रहते हैं।
 
 `prepublishOnly` द्वार को दोबारा चलाता है, इसलिए बिगड़ा हुआ ट्री प्रकाशित नहीं हो सकता। README की तस्वीरें `scripts/gen-readme-assets.py` बनाता है (Python + Pillow: चार hero WebP और `docs/assets/dsh-tender-matrix-flow-v5-{light,dark}.svg`) और इसे दोबारा चलाया जा सकता है।
 
