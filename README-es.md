@@ -47,9 +47,9 @@ Devuelve una lista de qué fila, qué columna y qué difiere, para que la agenci
   <img src="https://raw.githubusercontent.com/PerryLink/dsh-tender-matrix/main/docs/assets/dsh-tender-matrix-flow-v5-light.svg" width="100%" alt="Estructura de dsh-tender-matrix: el material se analiza en cabecera más filas; cada columna de la matriz lleva las reglas que la leen —TM-001 en la cabecera, TM-006 en seq, TM-003 en maxScore, TM-004 en bidderA, TM-005 y TM-007 en basis, y TM-002 en la celda bidderA comparando 32 > 30—; TM-003/TM-004 se omiten porque target no está configurado; dos salidas, issues[] y skipped[], sin veredicto de cumplimiento.">
 </picture>
 
-![dsh-tender-matrix: ejecución real de terminal](https://raw.githubusercontent.com/PerryLink/dsh-tender-matrix/main/docs/assets/dsh-tender-matrix-demo.gif)
+![dsh-tender-matrix: mockup ilustrativo (salida real renderizada) de terminal](https://raw.githubusercontent.com/PerryLink/dsh-tender-matrix/main/docs/assets/dsh-tender-matrix-demo.gif)
 
-*Repetición animada de una ejecución real registrada en este repositorio.*
+*Mockup ilustrativo: fotogramas animados renderizados a partir de la salida real del comando en este repositorio (no es una captura de pantalla).*
 
 ## Instalación en tres pasos
 

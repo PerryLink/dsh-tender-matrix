@@ -7,7 +7,7 @@
 
 # dsh-tender-matrix
 
-当前版本 `0.2.22`。
+当前版本 `0.2.23`。
 
 **在评审会之前，把评标因素评分矩阵里的算术错误逐行指出来——只列差异，不替评标委员会下结论。**
 
@@ -40,9 +40,9 @@ dsh plugin --profile <name> add dsh-tender-matrix
 
 ## 它是什么
 
-![dsh-tender-matrix 真实终端运行](https://raw.githubusercontent.com/PerryLink/dsh-tender-matrix/main/docs/assets/dsh-tender-matrix-demo.gif)
+![dsh-tender-matrix 终端输出示意渲染](https://raw.githubusercontent.com/PerryLink/dsh-tender-matrix/main/docs/assets/dsh-tender-matrix-demo.gif)
 
-*本仓库一次真实运行的动图回放。*
+*示意动图（Illustrative mockup）：由本仓库真实命令输出渲染的示意帧，不是真实截图。*
 
 `dsh-tender-matrix` 读取一份**评标因素评分矩阵**——表头（项目、招标编号、评标办法）加每个评审因素一行——核对这份矩阵自身的算术与齐备：是否写明项目与评标办法、单项得分是否超过该项分值上限、各项分值上限合计是否等于你配置的总分、某个投标人的各项得分合计是否等于你配置的合计、每条评分是否填写评分依据、评审因素序号是否唯一、评分依据栏是否残留未替换的占位符。
 

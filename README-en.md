@@ -7,7 +7,7 @@
 
 # dsh-tender-matrix
 
-Current version `0.2.22`.
+Current version `0.2.23`.
 
 **Point out the arithmetic errors in an evaluation-factor scoring matrix before the review meeting — differences only, never the committee's verdict.**
 
@@ -114,9 +114,9 @@ The sample input is `samples/quickstart/input/TM-001-unsafe.json`, the expected 
 
 ### Examples
 
-![dsh-tender-matrix: real terminal run](https://raw.githubusercontent.com/PerryLink/dsh-tender-matrix/main/docs/assets/dsh-tender-matrix-demo.gif)
+![dsh-tender-matrix: illustrative terminal-output render](https://raw.githubusercontent.com/PerryLink/dsh-tender-matrix/main/docs/assets/dsh-tender-matrix-demo.gif)
 
-*Animated replay of a real run recorded in this repository.*
+*Illustrative mockup: animated frames rendered from the real command output in this repository (not a screenshot).*
 
 These are the plugin's real entry points; install once, then call one.
 

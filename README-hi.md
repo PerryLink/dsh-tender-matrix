@@ -47,9 +47,9 @@ dsh plugin --profile <name> add dsh-tender-matrix
   <img src="https://raw.githubusercontent.com/PerryLink/dsh-tender-matrix/main/docs/assets/dsh-tender-matrix-flow-v5-light.svg" width="100%" alt="dsh-tender-matrix संरचना: सामग्री parseTable से शीर्षक और पंक्तियों में बदलती है; मैट्रिक्स का प्रत्येक कॉलम उसे पढ़ने वाले नियमों के साथ अंकित है — शीर्षक पर TM-001, seq पर TM-006, maxScore पर TM-003, bidderA पर TM-004, basis पर TM-005 और TM-007, और bidderA सेल पर TM-002 जो 32 > 30 की तुलना करता है; TM-003/TM-004 target सेट न होने से skipped हैं; नीचे issues[] और skipped[] के दो निर्गम, कोई अनुपालन निर्णय नहीं।">
 </picture>
 
-![dsh-tender-matrix का असली टर्मिनल रन](https://raw.githubusercontent.com/PerryLink/dsh-tender-matrix/main/docs/assets/dsh-tender-matrix-demo.gif)
+![dsh-tender-matrix का इलस्ट्रेटिव टर्मिनल-आउटपुट रेंडर](https://raw.githubusercontent.com/PerryLink/dsh-tender-matrix/main/docs/assets/dsh-tender-matrix-demo.gif)
 
-*इस रिपॉज़िटरी में दर्ज असली रन का एनिमेटेड रीप्ले।*
+*इलस्ट्रेटिव मॉकअप: इस रिपॉज़िटरी में असली कमांड आउटपुट से रेंडर किए गए एनिमेटेड फ़्रेम (स्क्रीनशॉट नहीं)।*
 
 ## तीन चरणों में शुरुआत
 
