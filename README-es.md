@@ -6,7 +6,7 @@
 
 # dsh-tender-matrix
 
-Versión actual `0.2.25`.
+Versión actual `0.2.26`.
 
 **Señale los errores aritméticos de una matriz de puntuación de factores de evaluación antes de la reunión de revisión: solo diferencias, nunca el veredicto del comité.**
 

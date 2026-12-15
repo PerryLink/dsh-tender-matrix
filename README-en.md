@@ -6,7 +6,7 @@
 
 # dsh-tender-matrix
 
-Current version `0.2.25`.
+Current version `0.2.26`.
 
 **Point out the arithmetic errors in an evaluation-factor scoring matrix before the review meeting — differences only, never the committee's verdict.**
 
