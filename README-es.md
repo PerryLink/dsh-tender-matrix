@@ -6,13 +6,13 @@
 
 # dsh-tender-matrix
 
-Versión actual `0.2.26`.
+Versión actual `0.2.27`.
 
 **Señale los errores aritméticos de una matriz de puntuación de factores de evaluación antes de la reunión de revisión: solo diferencias, nunca el veredicto del comité.**
 
 Un verificador de DeepSeek Harness para agencias de licitación, apoyo a la evaluación y revisión interna: lee una matriz de puntuación (cabecera del expediente más una fila por factor de evaluación) y comprueba la aritmética y la integridad de esa propia matriz con un paquete de reglas versionado.
 
-Última verificación: DeepSeek Harness `dsh-v0.3.0-rc.1` (2026-12-12).
+Última verificación: DeepSeek Harness `dsh-v0.3.0-rc.4` (2026-12-18).
 
 [Instalación](#instalación-en-tres-pasos) · [Configuración](#configuración) · [FAQ](#faq) · [简体中文](README.md) · [English](README-en.md) · [Español](README-es.md) · [Português](README-pt.md) · [हिन्दी](README-hi.md)
 
