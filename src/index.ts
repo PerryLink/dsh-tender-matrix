@@ -13,6 +13,8 @@ import { loadRulesetFile } from './shared/memo.ts'
 export const name = 'dsh-tender-matrix'
 export const inject = ['tools']
 export { Config }
+export { screenTenderCollusionSignals } from './v2-collusion-screener.ts'
+export type { BidderSubmission, CollusionSignal } from './v2-collusion-screener.ts'
 
 /** Tool id exposed to the model, and the row id in `cordis.patch.yml`. */
 export const TOOL_NAME = 'tender_matrix'
