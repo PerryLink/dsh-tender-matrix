@@ -1,6 +1,6 @@
 {
   "name": "dsh-tender-matrix",
-  "version": "0.2.29",
+  "version": "0.2.30",
   "description": "核对评标因素评分矩阵的项目表头、单项分值上限、分值合计、评分依据、序号唯一性与模板占位符，输出可定位的结构化差异清单。",
   "type": "module",
   "main": "lib/index.mjs",
