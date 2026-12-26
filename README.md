@@ -28,6 +28,13 @@ DeepSeek Harness `>=0.4.0-alpha.1 <0.5.0-0` · Node `>=24.9.0 <25` · 纯离线�
 dsh plugin --profile <name> add dsh-tender-matrix
 ```
 
+### 装完后第一句试试
+
+> 用自带样例跑一次这项检查，告诉我发现了几条问题、分别是什么级别。
+
+*(自带样例路径：`samples/quickstart/input/TM-001-unsafe.json`，零准备直接可测)*
+
+
 2. 在仓库根目录运行自带的最小样例脚本：
 
 ```bash
@@ -35,6 +42,8 @@ node samples/quickstart/run.mjs --check
 ```
 
 3. 默认样例读取 `samples/quickstart/input/TM-001-unsafe.json`，预期汇总为 `issueCount: 1`（`warn: 1`）、`skippedCount: 2`（`TM-003`、`TM-004`）。
+
+**首跑对话示例**：*「用 `dsh-tender-matrix` 核验 `samples/quickstart/input/TM-001-unsafe.json`，检查评标分值上限、得分合计自洽与评审依据占位符。」*
 
 ![快速上手运行效果](docs/assets/quickstart.png)
 

@@ -28,13 +28,22 @@ DeepSeek Harness `>=0.4.0-alpha.1 <0.5.0-0` · Node `>=24.9.0 <25` · Offline lo
 dsh plugin --profile <name> add dsh-tender-matrix
 ```
 
+### Try this first after install
+
+> 用自带样例跑一次这项检查，告诉我发现了几条问题、分别是什么级别。
+
+*(Bundled sample: `samples/quickstart/input/TM-001-unsafe.json`)*
+
+
 2. Run the bundled minimal sample script from the repository root:
 
 ```bash
 node samples/quickstart/run.mjs --check
 ```
 
-2. Using `samples/quickstart/input/TM-001-unsafe.json`, the expected output reports `issueCount: 1` (`warn: 1`) and `skippedCount: 2` (`TM-003`, `TM-004`).
+3. Using `samples/quickstart/input/TM-001-unsafe.json`, the expected output reports `issueCount: 1` (`warn: 1`) and `skippedCount: 2` (`TM-003`, `TM-004`).
+
+**First-run chat prompt:** *"Check `samples/quickstart/input/TM-001-unsafe.json` with `dsh-tender-matrix` for score-ceiling violations, total consistency, and placeholder text."*
 
 ![Quickstart output](docs/assets/quickstart.png)
 
