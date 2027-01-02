@@ -1,6 +1,7 @@
 {
   "meta": {
     "title": "Tender matrix check",
-    "description": "Point out the arithmetic errors in an evaluation-factor scoring matrix before the review meeting — differences only, never the committee's verdict."
+    "description": "Point out the arithmetic errors in an evaluation-factor scoring matrix before the review meeting — differences only, never the committee's verdict.",
+    "detail": "docs/MARKET-en.md"
   }
 }
